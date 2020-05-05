@@ -1,1 +1,0 @@
-![](https://www.yuhan.ac.kr/imgViewer/cmsImgViewer.jsp?type=MAINIMG&FILE_PATH=/web/upload/main/201911270818565051.png&FILE_NM=%EC%9E%90%EC%9C%A8%ED%98%91%EC%95%BD%ED%98%95)![](https://www.yuhan.ac.kr/index.do)
